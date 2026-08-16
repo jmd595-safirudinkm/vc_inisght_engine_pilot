@@ -1,0 +1,49 @@
+{
+  "name": "vc-insight-engine-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Recommendation-only Data Science Use-Case Advisor",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "packageManager": "npm@11.6.2",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "tsx scripts/worker.ts",
+    "env:check": "tsx --env-file=.env.example scripts/validate-env.ts",
+    "format": "prettier --write src tests scripts package.json tsconfig.json next.config.ts playwright.config.ts vitest.config.ts vitest.integration.config.ts eslint.config.mjs next-env.d.ts",
+    "format:check": "prettier --check src tests scripts package.json tsconfig.json next.config.ts playwright.config.ts vitest.config.ts vitest.integration.config.ts eslint.config.mjs next-env.d.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:contract": "vitest run tests/contract",
+    "test:architecture": "vitest run tests/architecture",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "test:e2e": "playwright test",
+    "check": "npm run env:check && npm run format:check && npm run lint && npm run typecheck && npm run test && npm run test:integration && npm run build"
+  },
+  "dependencies": {
+    "next": "16.3.1",
+    "pg": "8.23.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@types/node": "26.2.0",
+    "@types/pg": "8.21.0",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.3.1",
+    "prettier": "3.9.6",
+    "tsx": "4.23.12",
+    "typescript": "6.0.3",
+    "vitest": "4.1.10"
+  }
+}

@@ -1,0 +1,31 @@
+import { z } from "zod";
+
+export const projectIdSchema = z.uuid().brand<"ProjectId">();
+export const dataSourceIdSchema = z.uuid().brand<"DataSourceId">();
+export const storageObjectIdSchema = z.uuid().brand<"StorageObjectId">();
+export const datasetIdSchema = z.uuid().brand<"DatasetId">();
+export const datasetVersionIdSchema = z.uuid().brand<"DatasetVersionId">();
+export const datasetProfileIdSchema = z.uuid().brand<"DatasetProfileId">();
+export const columnProfileIdSchema = z.uuid().brand<"ColumnProfileId">();
+export const analysisRunIdSchema = z.uuid().brand<"AnalysisRunId">();
+export const opportunityIdSchema = z.uuid().brand<"OpportunityId">();
+export const artifactIdSchema = z.uuid().brand<"ArtifactId">();
+export const agentCallIdSchema = z.uuid().brand<"AgentCallId">();
+export const jobIdSchema = z.uuid().brand<"JobId">();
+export const jobAttemptIdSchema = z.uuid().brand<"JobAttemptId">();
+export const userIdSchema = z.uuid().brand<"UserId">();
+
+export type ProjectId = z.infer<typeof projectIdSchema>;
+export type DataSourceId = z.infer<typeof dataSourceIdSchema>;
+export type StorageObjectId = z.infer<typeof storageObjectIdSchema>;
+export type DatasetId = z.infer<typeof datasetIdSchema>;
+export type DatasetVersionId = z.infer<typeof datasetVersionIdSchema>;
+export type DatasetProfileId = z.infer<typeof datasetProfileIdSchema>;
+export type ColumnProfileId = z.infer<typeof columnProfileIdSchema>;
+export type AnalysisRunId = z.infer<typeof analysisRunIdSchema>;
+export type OpportunityId = z.infer<typeof opportunityIdSchema>;
+export type ArtifactId = z.infer<typeof artifactIdSchema>;
+export type AgentCallId = z.infer<typeof agentCallIdSchema>;
+export type JobId = z.infer<typeof jobIdSchema>;
+export type JobAttemptId = z.infer<typeof jobAttemptIdSchema>;
+export type UserId = z.infer<typeof userIdSchema>;

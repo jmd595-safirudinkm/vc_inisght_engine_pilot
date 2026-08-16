@@ -1,0 +1,9 @@
+.next
+coverage
+documents
+node_modules
+phases
+playwright-report
+test-results
+tmp
+package-lock.json
